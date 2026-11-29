@@ -3,7 +3,7 @@ services:
     build: .
     command: uvicorn aegis.api:app --host 0.0.0.0 --port 8000
     ports: ["8000:8000"]
-    volumes: ["./models:/app/models", "./data:/app/data"]
+    volumes: ["./data:/app/data"]
   dashboard:
     build: .
     command: streamlit run dashboard/app.py --server.address 0.0.0.0
@@ -11,4 +11,4 @@ services:
     depends_on: [api]
     environment:
       AEGIS_API_URL: http://api:8000
-    volumes: ["./models:/app/models", "./data:/app/data"]
+    volumes: ["./data:/app/data"]
