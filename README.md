@@ -249,7 +249,7 @@ AEGIS-AI/
 
 ## 🤝 Contributing
 
-Issues, bug reports, and thoughtful improvements are welcome. Please include reproduction steps, expected behaviour, and relevant logs when reporting a problem. Do not upload credentials, private telemetry, or sensitive operational data.
+See the [contribution guide](docs/CONTRIBUTING.md) before opening a pull request. Issues, bug reports, and thoughtful improvements are welcome. Please include reproduction steps, expected behaviour, and relevant logs when reporting a problem. Do not upload credentials, private telemetry, or sensitive operational data.
 
 ## 📜 License
 
