@@ -26,7 +26,7 @@ def test_predict_rejects_out_of_range_sensor_value():
 
 
 def test_predict_returns_503_without_model(monkeypatch):
-    monkeypatch.setattr(api_module.MODEL_PATH, "is_file", lambda: False)
+    monkeypatch.setattr(api_module, "MODEL_PATH", type("MissingModel", (), {"is_file": lambda self: False})())
     payload = {
         "air_temperature_k": 300,
         "process_temperature_k": 310,
